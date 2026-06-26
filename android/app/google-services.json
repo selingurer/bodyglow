@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "697584144614",
+    "project_id": "body-glow",
+    "storage_bucket": "body-glow.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697584144614:android:17f80fa592af188af4eb27",
+        "android_client_info": {
+          "package_name": "com.example.body_glow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAnR1bkrm602NwcoAwzU9FSWrJOyq-d3w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
